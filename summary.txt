@@ -1,0 +1,11 @@
+SUMMARY: the four combinations
+======================================================================
+
+                                 Accuracy  Precision (macro)  Recall (macro)  F1 (macro)  F1 (weighted)
+Combination                                                                                            
+TF-IDF (1,2)-gram + Linear SVM     0.7893             0.7898          0.7893      0.7892         0.7892
+BoW (1,2)-gram + Linear SVM        0.7862             0.7872          0.7862      0.7860         0.7860
+BoW (1,2)-gram + Naive Bayes       0.7787             0.7787          0.7787      0.7787         0.7787
+TF-IDF (1,2)-gram + Naive Bayes    0.7768             0.7768          0.7768      0.7768         0.7768
+
+Winning combination: TF-IDF (1,2)-gram + Linear SVM with macro F1 = 0.7892
