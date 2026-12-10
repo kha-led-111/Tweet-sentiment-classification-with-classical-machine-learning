@@ -1,0 +1,8 @@
+# Pinned to the versions this app was tested with (Python 3.10).
+# Match the scikit-learn version your notebook used if you can: the .joblib
+# files were written by that version.
+streamlit==1.65.0
+scikit-learn==1.7.2
+joblib==1.6.0
+pandas==2.3.3
+nltk==3.10.4
