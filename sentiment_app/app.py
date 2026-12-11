@@ -19,7 +19,7 @@ import pandas as pd
 import streamlit as st
 
 APP_DIR = Path(__file__).resolve().parent
-VECTORIZER_FILE = APP_DIR / "tfidf_vectorizer.joblib"
+VECTORIZER_FILE = APP_DIR / "best_vectorizer.joblib"
 MODEL_FILE = APP_DIR / "best_model.joblib"
 
 # Numbers from Khaled's own notebook run (sentiment140, 500,000-tweet sample,
